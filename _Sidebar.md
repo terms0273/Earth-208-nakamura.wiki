@@ -1,6 +1,20 @@
 ## Home
 * [Home](https://github.com/terms0273/Earth-208-nakamura/wiki)
 
+## 概要
+* 目的
+* 画面イメージ
+* 動作環境
+  * サーバー
+  * クライアント
+* 仕様
+
+## 機能
+* ログイン/ログアウト
+* ユーザー作成
+* ユーザー一覧表示
+* ユーザーエディット
+
 ## テスト
 * [単体テスト報告](https://github.com/terms0273/Earth-208-nakamura/wiki/%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88%E5%A0%B1%E5%91%8A)
 * 結合テスト報告
