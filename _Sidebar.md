@@ -11,7 +11,7 @@
 
 ## 機能
 * [ログイン/ログアウト](https://github.com/terms0273/Earth-208-nakamura/wiki/%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3-%E3%83%AD%E3%82%B0%E3%82%A2%E3%82%A6%E3%83%88)
-* ユーザー作成
+* [ユーザー作成](https://github.com/terms0273/Earth-208-nakamura/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E4%BD%9C%E6%88%90)
 * ユーザー一覧表示
 * ユーザーエディット
 
